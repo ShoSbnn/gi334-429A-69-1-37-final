@@ -17,7 +17,7 @@ MonoBehaviour:
   strength: 1
   movePointMax: 3
   visualRange: 1
-  unitIcon: {fileID: 21300000, guid: 3d59497fafc264f4891a513bbe6b0170, type: 3}
+  unitIcon: {fileID: 21300000, guid: 165cab060ccdf6446bc90e1fa6606a2b, type: 3}
   armed: 0
   hasMusket: 0
   hasHorse: 0

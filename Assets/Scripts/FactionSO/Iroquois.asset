@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FactionData
   nation: 7
   isEuropean: 0
-  flagIcon: {fileID: 21300000, guid: 610f4e0dbc2e4da49a5e42884c81dca6, type: 3}
-  shieldIcon: {fileID: 21300000, guid: b22c6e28f75289e468abb65df0a88d3b, type: 3}
+  flagIcon: {fileID: 21300000, guid: b8cf62a587d3ac74d87ebfff391f67b0, type: 3}
+  shieldIcon: {fileID: 21300000, guid: dddbc8519b2dad64997d56687d60eb52, type: 3}
   unitIcon: {fileID: 0}
-  townIcon: {fileID: 21300000, guid: 821d3783d7f72ab468a1a88c7538064f, type: 3}
-  isTropicalNatives: 0
-  leaderSprite: {fileID: 21300000, guid: 9f46846ce0b912341915cec03d11fc51, type: 3}
+  townIcon: {fileID: 21300000, guid: f9036f3ddc7929b4aba742892aac6ef6, type: 3}
+  isTropicalNatives: 1
+  leaderSprite: {fileID: 21300000, guid: 1228c3df88940244c864b5ac184b73c7, type: 3}
